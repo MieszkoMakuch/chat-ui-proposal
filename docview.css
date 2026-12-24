@@ -1,0 +1,11 @@
+.dv{position:relative;flex:1;min-height:0;display:flex;flex-direction:column}
+.dvs{flex:1;overflow:auto;background:#3a3a3c;border-radius:12px;padding:20px;outline-offset:-2px;scrollbar-width:thin;overscroll-behavior:contain;touch-action:pan-x pan-y;--z:1}
+html:not(.dark) .dvs{background:#e4e4e7}
+.dvp{display:block;width:calc(100% * var(--z));max-width:calc(820px * var(--z));aspect-ratio:210/297;margin:0 auto 16px;background:#fff;box-shadow:0 1px 4px rgb(0 0 0/.35);border-radius:2px}.dvp:last-child{margin-bottom:0}
+.dvb{flex:none;display:flex;align-items:center;justify-content:center;height:44px;margin-bottom:-6px;color:var(--ink2);font-size:14px;line-height:20px;font-variant-numeric:tabular-nums}
+.dvb .pn{padding:0 14px}.dvb hr{width:1px;height:18px;border:0;margin:0 2px;background:var(--line)}.dvb button{height:32px;min-width:32px;border-radius:16px;display:grid;place-items:center;color:inherit}.dvb button:hover{background:var(--fill)}.dvb button:disabled{opacity:.4;cursor:default}.dvb .pc{min-width:52px}.dvb .ic{width:18px;height:18px}
+.pcard{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:16px;padding:10px 10px 10px 12px;margin:0 0 8px;font-size:14px;line-height:20px}.pcard:hover,.pcard.on{background:var(--fill)}
+.pcard>button{display:flex;align-items:center;gap:14px;flex:1;min-width:0;text-align:start}.pcard .th{width:48px;height:62px;flex:none;border-radius:4px;overflow:hidden;background:#fff;box-shadow:0 0 0 .5px rgb(0 0 0/.3)}.pcard .th img{display:block;width:100%}.pcard b,.pcard .tx span{display:block}.pcard b{overflow-wrap:anywhere}.pcard .tx span{color:var(--hint)}
+@media (max-width:767px){.dvs{border-radius:0;padding:8px 0}.dvp{border-radius:0;margin-bottom:8px;max-width:none}.dvb{position:absolute;top:18px;inset-inline-end:10px;height:28px;margin:0;border-radius:14px;background:rgb(28 28 30/.82);color:#fff;font-size:13px;pointer-events:none}.dvb .pn{padding:0 10px}.dvb .zo{display:none}.pcard .th{width:54px;height:70px}}
+.vb.isdoc{display:flex;padding:0 12px 12px!important;overflow:hidden}.solo .back1{display:grid!important}.solo .vh{padding-inline-start:8px!important}
+@media (max-width:767px){.vb.isdoc{padding:0!important}}

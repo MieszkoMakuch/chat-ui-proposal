@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weighted average</title>
+<style>
+body{margin:0;padding:32px;font:16px/24px system-ui,sans-serif;background:#fff;color:#1b1b1b}
+h1{font-size:22px;font-weight:500;margin:0 0 16px}
+div{display:flex;gap:12px;margin-bottom:8px}
+input{flex:1;min-width:0;padding:10px 12px;border:1px solid #ccc;border-radius:10px;font:inherit}
+output{display:block;margin-top:20px;font-size:32px;line-height:40px}
+</style>
+<h1>Weighted average</h1>
+<div><input value="4.5" aria-label="Grade 1"><input value="3" aria-label="Weight 1"></div>
+<div><input value="3.5" aria-label="Grade 2"><input value="2" aria-label="Weight 2"></div>
+<div><input value="5" aria-label="Grade 3"><input value="1" aria-label="Weight 3"></div>
+<output></output>
+<script>
+const show = () => {
+  let sum = 0, all = 0;
+  document.querySelectorAll('div').forEach((row) => {
+    const [grade, weight] = [...row.children].map((x) => parseFloat(x.value) || 0);
+    sum += grade * weight; all += weight;
+  });
+  document.querySelector('output').textContent = all ? (sum / all).toFixed(2) : '';
+};
+addEventListener('input', show);
+show();
+</script>
+</html>
